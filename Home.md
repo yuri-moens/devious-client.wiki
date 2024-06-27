@@ -34,7 +34,7 @@
 
 1. Start Devious, enjoy
 
-# Run client with Jagex account on Windows
+# Run Devious with Jagex account on Windows
 
 1. Follow https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts
 
